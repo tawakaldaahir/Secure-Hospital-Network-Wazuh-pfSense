@@ -90,4 +90,6 @@ This project is for educational purposes. Run these tests only on systems you ow
 
 ## Author
 
-[tawakaldaahir](https://github.com/tawakaldaahir)
+**Tawakal Daahir Ciise**  
+B.Sc. in Network and Security | SOC  
+GitHub: [@tawakaldaahir](https://github.com/tawakaldaahir)
