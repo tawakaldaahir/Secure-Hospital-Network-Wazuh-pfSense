@@ -91,5 +91,6 @@ This project is for educational purposes. Run these tests only on systems you ow
 ## Author
 
 **Tawakal Daahir Ciise**  
-B.Sc. in Network and CyberSecurity | SOC  
+B.Sc. in Network and CyberSecurity
 GitHub: [@tawakaldaahir](https://github.com/tawakaldaahir)
+Linkedln: www.linkedin.com/in/tawakal-dahir-isse-7b7522395
