@@ -1,0 +1,34 @@
+METASPLOIT ATTACK TEST
+======================
+
+Attacker:
+Kali Linux
+
+Target:
+Hospital Server
+
+Target IP:
+192.168.30.129
+
+Tool:
+Metasploit Framework
+
+Module:
+auxiliary/scanner/http/http_version
+
+Command:
+use auxiliary/scanner/http/http_version
+set RHOSTS 192.168.30.129
+run
+
+Attack Type:
+HTTP Enumeration
+
+Suricata SID:
+1000003
+
+Wazuh Rule ID:
+100400
+
+Result:
+Suricata detected and dropped the HTTP enumeration activity, and the event was forwarded to Wazuh.

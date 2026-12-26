@@ -1,0 +1,27 @@
+FILE INTEGRITY MONITORING TEST
+==============================
+
+Endpoint:
+Admin PC
+
+Operating System:
+Windows 10
+
+Monitored Path:
+C:\Users\Admin_pc\Desktop\FIM
+
+Test Activities:
+1. File creation
+2. File modification
+3. File deletion
+
+Wazuh FIM Rules:
+553
+554
+550
+
+Purpose:
+To verify that Wazuh detects changes to monitored files.
+
+Result:
+Wazuh generated FIM alerts for file changes on the monitored directory.

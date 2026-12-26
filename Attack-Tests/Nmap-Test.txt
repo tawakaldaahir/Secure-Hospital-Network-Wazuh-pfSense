@@ -1,0 +1,29 @@
+NMAP ATTACK TEST
+================
+
+Attacker:
+Kali Linux
+
+Target:
+Hospital Server
+
+Target IP:
+192.168.30.129
+
+Tool:
+Nmap
+
+Command:
+nmap -sS -p 1-1000 192.168.30.129
+
+Detection:
+Suricata detected and dropped the Nmap scanning activity.
+
+Suricata SID:
+1000001
+
+Wazuh Rule ID:
+100300
+
+Result:
+Nmap scan was detected and the event was forwarded to Wazuh Threat Hunting.

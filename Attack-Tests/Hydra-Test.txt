@@ -1,0 +1,32 @@
+SSH BRUTE FORCE TEST
+====================
+
+Attacker:
+Kali Linux
+
+Target:
+Hospital Server
+
+Target IP:
+192.168.30.129
+
+Target Port:
+22
+
+Tool:
+Hydra
+
+Attack:
+SSH Brute Force
+
+Detection:
+Suricata detected multiple SSH connection attempts and generated a DROP alert.
+
+Suricata SID:
+1000100
+
+Wazuh Rule ID:
+100200
+
+Result:
+The SSH brute-force activity was detected and reported to Wazuh.
